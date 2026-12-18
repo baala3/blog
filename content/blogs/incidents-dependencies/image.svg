@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Five dependency incidents I think you should know">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#ef4444"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/></marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#f87171"/></marker>
+    <radialGradient id="glowRed"><stop offset="0" stop-color="#ef4444" stop-opacity="0.2"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowAmber"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.15"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0f1015"/>
+  <line x1="60" y1="0" x2="60" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="120" y1="0" x2="120" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="180" y1="0" x2="180" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="240" y1="0" x2="240" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="300" y1="0" x2="300" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="360" y1="0" x2="360" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="420" y1="0" x2="420" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="480" y1="0" x2="480" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="540" y1="0" x2="540" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="600" y1="0" x2="600" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="660" y1="0" x2="660" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="720" y1="0" x2="720" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="780" y1="0" x2="780" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="840" y1="0" x2="840" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="900" y1="0" x2="900" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="960" y1="0" x2="960" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="1020" y1="0" x2="1020" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="1080" y1="0" x2="1080" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="1140" y1="0" x2="1140" y2="630" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="60" x2="1200" y2="60" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="120" x2="1200" y2="120" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="180" x2="1200" y2="180" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="240" x2="1200" y2="240" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="300" x2="1200" y2="300" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="360" x2="1200" y2="360" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="420" x2="1200" y2="420" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="480" x2="1200" y2="480" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="540" x2="1200" y2="540" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="600" x2="1200" y2="600" stroke="#fff" stroke-opacity="0.03"/>
+  <ellipse cx="180" cy="120" rx="380" ry="260" fill="url(#glowRed)"/>
+  <ellipse cx="1060" cy="520" rx="380" ry="260" fill="url(#glowAmber)"/>
+  <rect width="1200" height="4" fill="url(#accent)"/>
+  <text x="60" y="52" font-family="monospace" font-size="16" font-weight="400" fill="#fca5a5" text-anchor="start">Incidents software engineers should know / Part 1</text>
+  <text x="60" y="103" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700" fill="#f8fafc" text-anchor="start">Five dependency incidents I think you should know</text>
+  <text x="60" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#a3adbd" text-anchor="start">What broke, how the teams fixed it and what we can learn</text>
+  <path d="M600,229 C600,256.5 150,256.5 150,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 300,256.5 300,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 450,256.5 450,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 600,256.5 600,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 750,256.5 750,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 900,256.5 900,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 1050,256.5 1050,284" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M150,284 C150,315.0 90,315.0 90,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M150,284 C150,315.0 175,315.0 175,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M300,284 C300,315.0 260,315.0 260,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M300,284 C300,315.0 345,315.0 345,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M450,284 C450,315.0 430,315.0 430,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M450,284 C450,315.0 515,315.0 515,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,284 C600,315.0 600,315.0 600,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M750,284 C750,315.0 685,315.0 685,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M750,284 C750,315.0 770,315.0 770,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M900,284 C900,315.0 855,315.0 855,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M900,284 C900,315.0 940,315.0 940,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M1050,284 C1050,315.0 1025,315.0 1025,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M1050,284 C1050,315.0 1110,315.0 1110,346" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M90,346 C90,379.0 60,379.0 60,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M90,346 C90,379.0 105,379.0 105,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M175,346 C175,379.0 195,379.0 195,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M260,346 C260,379.0 240,379.0 240,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M260,346 C260,379.0 285,379.0 285,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M345,346 C345,379.0 330,379.0 330,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M430,346 C430,379.0 420,379.0 420,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M430,346 C430,379.0 465,379.0 465,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M515,346 C515,379.0 510,379.0 510,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M515,346 C515,379.0 555,379.0 555,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M685,346 C685,379.0 645,379.0 645,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M685,346 C685,379.0 690,379.0 690,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M770,346 C770,379.0 735,379.0 735,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M770,346 C770,379.0 780,379.0 780,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M855,346 C855,379.0 870,379.0 870,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M940,346 C940,379.0 915,379.0 915,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M940,346 C940,379.0 960,379.0 960,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M1025,346 C1025,379.0 1005,379.0 1005,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M1110,346 C1110,379.0 1095,379.0 1095,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M1110,346 C1110,379.0 1140,379.0 1140,412" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <path d="M600,229 C600,256.5 150,256.5 150,284" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M150,284 C150,315.0 175,315.0 175,346" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M175,346 C175,379.0 160,379.0 160,412" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <line x1="160" y1="412" x2="160" y2="464" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <path d="M600,229 C600,256.5 300,256.5 300,284" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M300,284 C300,315.0 345,315.0 345,346" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M345,346 C345,379.0 380,379.0 380,412" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <line x1="380" y1="412" x2="380" y2="464" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <path d="M600,229 C600,256.5 600,256.5 600,284" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M600,284 C600,315.0 600,315.0 600,346" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M600,346 C600,379.0 600,379.0 600,412" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <line x1="600" y1="412" x2="600" y2="464" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <path d="M600,229 C600,256.5 900,256.5 900,284" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M900,284 C900,315.0 855,315.0 855,346" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M855,346 C855,379.0 820,379.0 820,412" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <line x1="820" y1="412" x2="820" y2="464" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <path d="M600,229 C600,256.5 1050,256.5 1050,284" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M1050,284 C1050,315.0 1025,315.0 1025,346" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M1025,346 C1025,379.0 1040,379.0 1040,412" fill="none" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.6"/>
+  <line x1="1040" y1="412" x2="1040" y2="464" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <circle cx="150" cy="284" r="5" fill="#475569"/>
+  <circle cx="300" cy="284" r="5" fill="#475569"/>
+  <circle cx="450" cy="284" r="5" fill="#475569"/>
+  <circle cx="600" cy="284" r="5" fill="#475569"/>
+  <circle cx="750" cy="284" r="5" fill="#475569"/>
+  <circle cx="900" cy="284" r="5" fill="#475569"/>
+  <circle cx="1050" cy="284" r="5" fill="#475569"/>
+  <circle cx="90" cy="346" r="4" fill="#475569"/>
+  <circle cx="175" cy="346" r="4" fill="#475569"/>
+  <circle cx="260" cy="346" r="4" fill="#475569"/>
+  <circle cx="345" cy="346" r="4" fill="#475569"/>
+  <circle cx="430" cy="346" r="4" fill="#475569"/>
+  <circle cx="515" cy="346" r="4" fill="#475569"/>
+  <circle cx="600" cy="346" r="4" fill="#475569"/>
+  <circle cx="685" cy="346" r="4" fill="#475569"/>
+  <circle cx="770" cy="346" r="4" fill="#475569"/>
+  <circle cx="855" cy="346" r="4" fill="#475569"/>
+  <circle cx="940" cy="346" r="4" fill="#475569"/>
+  <circle cx="1025" cy="346" r="4" fill="#475569"/>
+  <circle cx="1110" cy="346" r="4" fill="#475569"/>
+  <circle cx="60" cy="412" r="3" fill="#475569"/>
+  <circle cx="105" cy="412" r="3" fill="#475569"/>
+  <circle cx="195" cy="412" r="3" fill="#475569"/>
+  <circle cx="240" cy="412" r="3" fill="#475569"/>
+  <circle cx="285" cy="412" r="3" fill="#475569"/>
+  <circle cx="330" cy="412" r="3" fill="#475569"/>
+  <circle cx="420" cy="412" r="3" fill="#475569"/>
+  <circle cx="465" cy="412" r="3" fill="#475569"/>
+  <circle cx="510" cy="412" r="3" fill="#475569"/>
+  <circle cx="555" cy="412" r="3" fill="#475569"/>
+  <circle cx="645" cy="412" r="3" fill="#475569"/>
+  <circle cx="690" cy="412" r="3" fill="#475569"/>
+  <circle cx="735" cy="412" r="3" fill="#475569"/>
+  <circle cx="780" cy="412" r="3" fill="#475569"/>
+  <circle cx="870" cy="412" r="3" fill="#475569"/>
+  <circle cx="915" cy="412" r="3" fill="#475569"/>
+  <circle cx="960" cy="412" r="3" fill="#475569"/>
+  <circle cx="1005" cy="412" r="3" fill="#475569"/>
+  <circle cx="1095" cy="412" r="3" fill="#475569"/>
+  <circle cx="1140" cy="412" r="3" fill="#475569"/>
+  <circle cx="160" cy="412" r="13" fill="#ef4444" fill-opacity="0.2"/>
+  <circle cx="160" cy="412" r="6" fill="#ef4444"/>
+  <circle cx="380" cy="412" r="13" fill="#ef4444" fill-opacity="0.2"/>
+  <circle cx="380" cy="412" r="6" fill="#ef4444"/>
+  <circle cx="600" cy="412" r="13" fill="#ef4444" fill-opacity="0.2"/>
+  <circle cx="600" cy="412" r="6" fill="#ef4444"/>
+  <circle cx="820" cy="412" r="13" fill="#ef4444" fill-opacity="0.2"/>
+  <circle cx="820" cy="412" r="6" fill="#ef4444"/>
+  <circle cx="1040" cy="412" r="13" fill="#ef4444" fill-opacity="0.2"/>
+  <circle cx="1040" cy="412" r="6" fill="#ef4444"/>
+  <rect x="545" y="213" width="110" height="32" rx="8" fill="#1b1d26" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="600" y="234" font-family="monospace" font-size="15" font-weight="400" fill="#f8fafc" text-anchor="middle">your app</text>
+  <rect x="60" y="466" width="200" height="124" rx="10" fill="#1b1d26" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="160" y="498" font-family="monospace" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">left-pad</text>
+  <text x="160" y="520" font-family="monospace" font-size="14" font-weight="400" fill="#fbbf24" text-anchor="middle">2016</text>
+  <text x="160" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">Package</text>
+  <text x="160" y="571" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">disappeared</text>
+  <rect x="280" y="466" width="200" height="124" rx="10" fill="#1b1d26" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="380" y="498" font-family="monospace" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">event-stream</text>
+  <text x="380" y="520" font-family="monospace" font-size="14" font-weight="400" fill="#fbbf24" text-anchor="middle">2018</text>
+  <text x="380" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">Maintainer</text>
+  <text x="380" y="571" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">changed</text>
+  <rect x="500" y="466" width="200" height="124" rx="10" fill="#1b1d26" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="600" y="498" font-family="monospace" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">SolarWinds</text>
+  <text x="600" y="520" font-family="monospace" font-size="14" font-weight="400" fill="#fbbf24" text-anchor="middle">2020</text>
+  <text x="600" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">Build server</text>
+  <text x="600" y="571" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">infected</text>
+  <rect x="720" y="466" width="200" height="124" rx="10" fill="#1b1d26" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="820" y="498" font-family="monospace" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">xz</text>
+  <text x="820" y="520" font-family="monospace" font-size="14" font-weight="400" fill="#fbbf24" text-anchor="middle">2024</text>
+  <text x="820" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">Helper was</text>
+  <text x="820" y="571" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">the attacker</text>
+  <rect x="940" y="466" width="200" height="124" rx="10" fill="#1b1d26" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="1040" y="498" font-family="monospace" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">Shai-Hulud</text>
+  <text x="1040" y="520" font-family="monospace" font-size="14" font-weight="400" fill="#fbbf24" text-anchor="middle">2025</text>
+  <text x="1040" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">Attack spread</text>
+  <text x="1040" y="571" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">by itself</text>
+</svg>
