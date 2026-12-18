@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-label="Dependencies: five incidents">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#ef4444"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/></marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#f87171"/></marker>
+    <radialGradient id="glowRed"><stop offset="0" stop-color="#ef4444" stop-opacity="0.2"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowAmber"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.15"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="#0f1015"/>
+  <line x1="60" y1="0" x2="60" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="120" y1="0" x2="120" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="180" y1="0" x2="180" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="240" y1="0" x2="240" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="300" y1="0" x2="300" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="360" y1="0" x2="360" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="420" y1="0" x2="420" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="480" y1="0" x2="480" y2="500" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="60" x2="500" y2="60" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="120" x2="500" y2="120" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="180" x2="500" y2="180" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="240" x2="500" y2="240" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="300" x2="500" y2="300" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="360" x2="500" y2="360" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="420" x2="500" y2="420" stroke="#fff" stroke-opacity="0.03"/>
+  <line x1="0" y1="480" x2="500" y2="480" stroke="#fff" stroke-opacity="0.03"/>
+  <ellipse cx="250" cy="130" rx="220" ry="160" fill="url(#glowRed)"/>
+  <rect width="500" height="4" fill="url(#accent)"/>
+  <g transform="translate(250,113)" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M0,-68 L62,-34 L0,0 L-62,-34 Z" fill="#2a2d3a" stroke="#e2e8f0"/>
+    <path d="M-62,-34 L0,0 L0,70 L-62,36 Z" fill="#1b1d26" stroke="#e2e8f0"/>
+    <path d="M62,-34 L0,0 L0,70 L62,36 Z" fill="#222531" stroke="#e2e8f0"/>
+    <path d="M-31,-51 L31,-17 L31,6" fill="none" stroke="#f59e0b"/>
+    <path d="M62,14 L96,74 L28,74 Z" fill="#ef4444" stroke="#0f1015" stroke-width="6"/>
+    <path d="M62,36 L62,52" fill="none" stroke="#fff" stroke-width="6"/>
+    <circle cx="62" cy="64" r="3.5" fill="#fff" stroke="none"/>
+  </g>
+  <text x="251" y="248" font-family="monospace" font-size="40" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="2">Dependencies</text>
+  <line x1="100" y1="268" x2="400" y2="268" stroke="#475569" stroke-width="1.5"/>
+  <text x="250" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="400" fill="#cbd5e1" text-anchor="middle">5 incidents you should know</text>
+  <rect x="100.9" y="322" width="98.8" height="28" rx="14" fill="#ef4444" fill-opacity="0.2" stroke="#f87171" stroke-width="1"/>
+  <text x="150.3" y="341" font-family="monospace" font-size="15" font-weight="400" fill="#fecaca" text-anchor="middle">left-pad</text>
+  <rect x="209.7" y="322" width="135.2" height="28" rx="14" fill="#ef4444" fill-opacity="0.2" stroke="#f87171" stroke-width="1"/>
+  <text x="277.3" y="341" font-family="monospace" font-size="15" font-weight="400" fill="#fecaca" text-anchor="middle">event-stream</text>
+  <rect x="354.9" y="322" width="44.2" height="28" rx="14" fill="#ef4444" fill-opacity="0.2" stroke="#f87171" stroke-width="1"/>
+  <text x="377.0" y="341" font-family="monospace" font-size="15" font-weight="400" fill="#fecaca" text-anchor="middle">xz</text>
+  <rect x="128.0" y="358" width="117.0" height="28" rx="14" fill="#ef4444" fill-opacity="0.2" stroke="#f87171" stroke-width="1"/>
+  <text x="186.5" y="377" font-family="monospace" font-size="15" font-weight="400" fill="#fecaca" text-anchor="middle">SolarWinds</text>
+  <rect x="255.0" y="358" width="117.0" height="28" rx="14" fill="#ef4444" fill-opacity="0.2" stroke="#f87171" stroke-width="1"/>
+  <text x="313.5" y="377" font-family="monospace" font-size="15" font-weight="400" fill="#fecaca" text-anchor="middle">Shai-Hulud</text>
+  <rect x="75" y="418" width="88" height="44" rx="8" fill="#1b1d26" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="119.0" y="445" font-family="monospace" font-size="15" font-weight="400" fill="#f8fafc" text-anchor="middle">your app</text>
+  <rect x="191" y="418" width="88" height="44" rx="8" fill="#1b1d26" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="235.0" y="445" font-family="monospace" font-size="15" font-weight="400" fill="#f8fafc" text-anchor="middle">package</text>
+  <rect x="307" y="418" width="118" height="44" rx="8" fill="#1b1d26" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="366.0" y="445" font-family="monospace" font-size="15" font-weight="400" fill="#f8fafc" text-anchor="middle">its package</text>
+  <line x1="163" y1="440" x2="189" y2="440" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="279" y1="440" x2="305" y2="440" stroke="#f87171" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+</svg>
