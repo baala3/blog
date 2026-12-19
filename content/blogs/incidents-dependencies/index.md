@@ -15,15 +15,16 @@ classes:
 - feature-mermaid
 ---
 
-This week my manager told me about the left-pad incident, where an 11-line npm package broke builds across the JavaScript world in 2016.
-I was surprised that one person could cause that by deleting their own code.<!--more-->
+Okay, so this week my manager told me about the left-pad incident, where a tiny npm package broke builds across the JavaScript world in 2016.
+I was surprised that one person could affect so many big companies just by deleting their own package.
+And the package itself is only 11 lines of code, which is crazy.<!--more-->
 
-Then I got an idea: why not list the most popular incidents that every software engineer should know?
-That's why I'm making this series.
-For each incident, I'll cover what happened, how the team fixed it and what we can learn from it.
+So then I got an idea: why not list the most popular incidents that every software engineer should know, and see what we can learn from them?
+That's how this series started.
 
-This first part has five incidents where the trouble came in through code that people had installed and trusted.
-Grab a coffee ☕ and let's start with the one that got me here.
+Each part takes one topic and goes through the biggest incidents around it.
+This is the first part, and the topic is dependencies, the code we install from other people.
+So grab a coffee ☕ and let's start with the one that got me here.
 
 ---
 
@@ -38,12 +39,14 @@ Grab a coffee ☕ and let's start with the one that got me here.
 
 ## 1. left-pad (2016): the package disappeared
 
-**The story.** Azer Koçulu had an npm package called `kik`.
-Kik, the messaging company, wanted the name, and npm gave it to them.
-Koçulu was unhappy with that decision and unpublished all 273 of his packages on March 22, 2016.
+**The story.** So there was this developer named Azer Koçulu, who had an npm package called `kik`.
+But there was already a messaging company called Kik, and they wanted that name.
+npm gave it to them.
 
-One of them was `left-pad`, which adds characters to the left of a string (yes, that's all it does).
-Babel depended on it through another package, so `npm install` started to fail with a 404 for thousands of projects.
+Koçulu was unhappy with that decision and couldn't do much about it, so they unpublished all 273 of their packages on March 22, 2016.
+
+One of them was `left-pad`, which just adds characters to the left of a string, and that's it.
+But Babel depended on it through another package, so `npm install` started to fail with 404 errors for thousands of projects around the world.
 
 **The fix.** Another developer published a copy as version 1.0.0 within ten minutes.
 Builds kept failing, since some packages asked for exactly `0.0.3`.
@@ -62,9 +65,10 @@ The [current policy](https://docs.npmjs.com/policies/unpublish) also blocks it w
 
 ## 2. event-stream (2018): the maintainer changed
 
-**The story.** `event-stream` is an npm package with helpers for Node.js streams, which process data piece by piece (like reading a big log file line by line).
+**The story.** The next one is also about an npm package, called `event-stream`.
+It's a helper for Node.js streams, which process data piece by piece (like reading a big log file line by line).
 It had millions of downloads, but its maintainer, Dominic Tarr, no longer used it.
-When a user called right9ctrl offered to take over, [Tarr said yes](https://github.com/dominictarr/event-stream/issues/116):
+Then a user called right9ctrl offered to take over, and [Tarr said yes](https://github.com/dominictarr/event-stream/issues/116):
 
 > he emailed me and said he wanted to maintain the module, so I gave it to him.
 
@@ -122,9 +126,10 @@ In May 2021 it [estimated](https://www.sec.gov/Archives/edgar/data/1739942/00017
 
 ## 4. xz (2024): the helper was the attacker
 
-The xz attacker mixed the last two methods: they earned a maintainer's trust like right9ctrl did, then hid the bad code in the release like the SolarWinds attackers did.
+This attack is a bit more complicated than the ones above, because the attacker mixed two methods.
+They earned the maintainer's trust like right9ctrl did, and then hid the bad code in the release like the SolarWinds attackers did.
 
-**The story.** xz is a compression tool that ships with most Linux systems, and one person, Lasse Collin, maintained it.
+**The story.** So basically, xz is a compression tool that ships with most Linux systems, and one person, Lasse Collin, maintained it.
 A contributor called "Jia Tan" showed up in 2021 and sent useful patches.
 Other accounts, which [investigators suspect were fake](https://en.wikipedia.org/wiki/XZ_Utils_backdoor), pressured Collin to hand over more control.
 Jia Tan became a maintainer.
@@ -142,16 +147,15 @@ Ubuntu delayed its 24.04 beta by a week to rebuild all of its packages.
 
 **What you can take from it.**
 
-- If something gets slower and you can't explain it, spend an hour on it. Most of the time you'll find a boring bug, I guess, but that's still worth fixing.
-- A release file can differ from the repo. Newer tools record [provenance](https://slsa.dev/spec/v1.0/provenance), which links a package to the commit and build that made it.
-- If your company depends on a small project, send money or patches. Collin was alone, and the attacker used that.
+- Run stable releases on your servers, and keep beta versions for test machines. Most people on stable Linux versions never got the bad xz.
+- Don't leave SSH open to the whole internet. Put it behind a VPN or allow only the IPs you need, because an attacker has to reach your SSH port to use a backdoor like this one.
+- Run [`npm audit signatures`](https://docs.npmjs.com/cli/commands/npm-audit) in your project. It tells you how many of your packages have a verified record of the repo and build they came from, and fails if a signature doesn't match.
 
 ---
 
 ## 5. Shai-Hulud (2025): the attack spread by itself
 
-Jia Tan needed about two years to get into one project.
-In September 2025, attackers got into hundreds of npm packages in days, because they automated the work.
+This one is very dangerous, and it's not a simple one either, since it spreads like COVID: one infected package infects the next ones.
 
 **The story.** There were two attacks, one week apart.
 
@@ -199,6 +203,7 @@ When you ship a feature, assume that both humans and bots will use it, and that 
 - Add rate limits, and think about what happens if someone calls your endpoint 1,000 times a minute.
 - Ask for an extra confirmation before risky actions, like deleting data or sending money.
 - Give AI agents their own limited access instead of your full account.
+- If you don't want bots on your site, block them at the firewall or CDN. A `robots.txt` file only asks bots to stay away, and bad ones ignore it. Cloudflare even has [AI Labyrinth](https://blog.cloudflare.com/ai-labyrinth/), which sends crawlers that ignore your rules into a maze of AI-generated pages 😄
 
 ---
 
